@@ -3,10 +3,9 @@
  * É escrito na tela assim que o programa é executado.
  */
 public class Cabecalho {
-    // TODO: troque pelos seus dados antes de entregar
-    private final String faculdade = "NOME DA SUA FACULDADE";
-    private final String aluno = "SEU NOME COMPLETO";
-    private final String professor = "NOME DO PROFESSOR";
+    private final String faculdade = "UNIFAN - Engenharia de Software - Turma A";
+    private final String aluno = "Marcos Antonio Rodrigues da Silva";
+    private final String professor = "Prof Brenno";
     private final String tema = "Instrumentos Musicais, Billie Eilish e Adele";
 
     public void escreva() {

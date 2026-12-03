@@ -1,7 +1,3 @@
-/**
- * Cabeçalho do quiz: UNIFAN - Engenharia de Software - Turma A | Marcos Antonio Rodrigues da Silva | Prof Brenno | Musica.
- * É escrito na tela assim que o programa é executado.
- */
 public class Cabecalho {
     private final String faculdade = "UNIFAN - Engenharia de Software - Turma A";
     private final String aluno = "Marcos Antonio Rodrigues da Silva";

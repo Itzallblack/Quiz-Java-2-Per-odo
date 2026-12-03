@@ -6,13 +6,10 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // 1) Escreve o cabeçalho na tela
         new Cabecalho().escreva();
 
-        // 2) Cria a lista com as 15 questões
         List<Questao> questoes = criarQuestoes();
 
-        // 3) Apresenta cada questão e conta os acertos
         int acertos = 0;
         for (int i = 0; i < questoes.size(); i++) {
             Questao questao = questoes.get(i);
@@ -26,7 +23,6 @@ public class Main {
             }
         }
 
-        // 4) Resultado final
         int total = questoes.size();
         double media = (acertos * 100.0) / total;
 
@@ -40,7 +36,6 @@ public class Main {
         System.out.println("Obrigado por participar do quiz!");
     }
 
-    /** Monta uma questão já preenchida (cada opção recebe o prefixo "A) ", "B) "...). */
     private static Questao criarQuestao(String pergunta, String a, String b, String c,
                                         String d, String e, String correta) {
         Questao q = new Questao();
@@ -54,11 +49,8 @@ public class Main {
         return q;
     }
 
-    /** Cria as 15 questões do quiz (10 sobre instrumentos musicais, 5 sobre Billie Eilish e Adele). */
     private static List<Questao> criarQuestoes() {
         List<Questao> lista = new ArrayList<>();
-
-        // ---------- Instrumentos musicais (10 questões) ----------
 
         lista.add(criarQuestao(
                 "O violino pertence a qual família de instrumentos?",
@@ -99,8 +91,6 @@ public class Main {
         lista.add(criarQuestao(
                 "Qual destes instrumentos de percussão consegue tocar notas musicais com alturas definidas?",
                 "Xilofone", "Pandeiro", "Triângulo", "Caixa-clara", "Bumbo", "A"));
-
-        // ---------- Billie Eilish e Adele (5 questões) ----------
 
         lista.add(criarQuestao(
                 "Qual é o nome do irmão de Billie Eilish, que co-escreve e produz as músicas dela?",
